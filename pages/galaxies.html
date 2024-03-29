@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+    <style>
+        main {
+            width: 100%;
+            height: 100%;
+            min-height: 100vh;
+            background-color: #000000a2;
+            /* backdrop-filter: blur(10px); */
+            z-index: 100;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero .title {
+            font-family: var(--chakra);
+            text-transform: uppercase;
+            font-weight: 700;
+            background-image: linear-gradient(to right, transparent, var(--skin-color-1));
+            backdrop-filter: blur(30px);
+            font-size: 60px;
+        }
+
+        .hero>p {
+            font-weight: 400;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .content {
+            /* background-color: rgba(240, 248, 255, 0.417); */
+            min-width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content>div {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid var(--skin-color-1);
+            margin: 10px 0;
+        }
+
+        .content .image-content img {
+            width: 300px;
+            height: 300px;
+            /* border-radius: 100%; */
+
+        }
+
+        .content .image-content {
+            background: #000;
+            min-height: 300px;
+        }
+
+        .content .text-content {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            min-height: 300px;
+            margin: 0;
+            background-color: #000000c5;
+        }
+
+        .content .text-content .title_ {
+            background-image: linear-gradient(to right, transparent, var(--skin-color-1));
+            backdrop-filter: blur(30px);
+            font-size: 30px;
+            font-family: var(--chakra);
+            text-transform: uppercase;
+            color: #fff;
+            padding-left: 20px;
+        }
+
+        .content .text-content .para {
+            padding: 20px;
+        }
+
+        .content .text-content a {
+            float: right;
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        footer {
+            height: 100px;
+            min-height: 0 !important;
+            background-color: #000000a2;
+        }
+
+        body {
+            background-image: url("../images/galaxy.jpg") !important;
+        }
+
+        a:hover {
+            opacity: 0.5;
+        }
+
+        @media screen and (max-width:575px) {
+            .content div {
+                flex-direction: column !important;
+            }
+
+            .content .image-content img {
+                width: 350px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="../css/global.css">
+    <title>CE | GALAXIES</title>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <header>
+                <div class="logo"><a href="../index.html">COSMIC<span>EXP</span>LORER</a></div>
+
+                <!-- Desktop Links -->
+
+                <div class="links">
+                    <a href="../index.html">explore</a>
+                    <a href="./planets.html">planets</a>
+                    <a href="./galaxies.html" class="active">galaxies</a>
+                    <a href="#">Join CE</a>
+                </div>
+                <div class="hamburger-menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                    </svg>
+                </div>
+            </header>
+
+            <!-- Mobile Menu Links -->
+
+            <aside class="mobile_menu">
+                <div class="mb_links">
+                    <a href="../index.html">Explore</a>
+                    <a href="./planets.html">planets</a>
+                    <a href="./galaxies.html" class="active">galaxies</a>
+                    <a href="#">Join CE</a>
+                </div>
+            </aside>
+        </nav>
+        <section class="hero">
+            <div class="title">THE GALAXIES</div>
+            <p>Galaxies consist of stars, planets, and vast clouds of gas and dust, all bound together by gravity. The
+                largest contain trillions of stars and can be more than a million light-years across.</p>
+            <button onclick="window.scrollBy(0, window.innerHeight)" class="scroll" style="background-color: transparent; color: var(--skin-color-1); border: none;"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                    class="bi bi-arrow-down" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
+                </svg></button>
+        </section>
+        <section class="content">
+        </section>
+    </main>
+    <footer>
+        <div class="copyright">
+            &copy;<span id="year"></span> All rights reserved by <a href="https://github.com/ufw0x">Sithika</a>.
+        </div>
+    </footer>
+    <script>
+        const galaxies = [
+            {
+                name: "Milky Way",
+                description: "The Milky Way is the galaxy that contains our Solar System, with the name describing the galaxy's appearance from Earth: a hazy band of light seen in the night sky formed from stars that cannot be individually distinguished by the naked eye.",
+                url: "https://solarsystem.nasa.gov/milky-way/overview/",
+                image_url: "milky.jpg"
+            },
+            {
+                name: "Andromeda",
+                description: "The Andromeda Galaxy is the nearest spiral galaxy to the Milky Way and is expected to collide with our galaxy in about 4.5 billion years. It is the largest galaxy in the Local Group and is visible to the naked eye from Earth in favorable conditions.",
+                url: "https://solarsystem.nasa.gov/andromeda/overview/",
+                image_url: "andro.jpg"
+            },
+            {
+                name: "Triangulum",
+                description: "The Triangulum Galaxy is the third-largest galaxy in the Local Group, after the Milky Way and Andromeda. It is a spiral galaxy located approximately 3 million light-years from Earth and is notable for its extensive star-forming regions.",
+                url: "https://solarsystem.nasa.gov/triangulum/overview/",
+                image_url: "tria.jpg"
+            },
+            {
+                name: "Messier 87",
+                description: "Messier 87 is a supergiant elliptical galaxy in the constellation Virgo. It is notable for containing the first black hole to be directly imaged, located in its center. The galaxy is part of the Virgo Cluster of galaxies and is approximately 55 million light-years from Earth.",
+                url: "https://solarsystem.nasa.gov/m87/overview/",
+                image_url: "mess.jpg"
+            },
+            {
+                name: "Sombrero",
+                description: "The Sombrero Galaxy is an unbarred spiral galaxy located in the constellation Virgo. It is named for its resemblance to a wide-brimmed hat and is notable for its large central bulge and prominent dust lane. The galaxy is approximately 28 million light-years from Earth.",
+                url: "https://solarsystem.nasa.gov/sombrero/overview/",
+                image_url: "somb.jpg"
+            },
+            {
+                name: "Whirlpool",
+                description: "The Whirlpool Galaxy, also known as Messier 51, is a spiral galaxy located in the constellation Canes Venatici. It is famous for its interaction with a smaller companion galaxy, which has led to intense star formation in the Whirlpool's arms. The galaxy is approximately 23 million light-years from Earth.",
+                url: "https://solarsystem.nasa.gov/whirlpool/overview/",
+                image_url: ""
+            },
+            {
+                name: "Centaurus A",
+                description: "Centaurus A is a peculiar galaxy located in the constellation Centaurus. It is a radio galaxy, emitting unusually high levels of radio waves due to its active galactic nucleus. Centaurus A is the fifth-brightest galaxy in the sky and is approximately 13 million light-years from Earth.",
+                url: "https://solarsystem.nasa.gov/centaurus-a/overview/",
+                image_url: ""
+            },
+            {
+                name: "Tadpole",
+                description: "The Tadpole Galaxy is a disrupted barred spiral galaxy located in the constellation Draco. It is named for its elongated tidal tails, which are caused by gravitational interactions with a smaller galaxy. The Tadpole Galaxy is approximately 420 million light-years from Earth.",
+                url: "https://solarsystem.nasa.gov/tadpole/overview/",
+                image_url: ""
+            }
+        ];
+
+
+
+        for (let i = 0; i < galaxies.length; i++) {
+            document.querySelector('.content').innerHTML += `<div class="glow-effect" style="${i % 2 == 1 ? "flex-direction:row-reverse;" : ""}">
+                <div class="image-content">
+                    <img src="../images/galaxies/${galaxies[i].image_url ? galaxies[i].image_url : "no.jpg"}" alt="${galaxies[i].name}">
+                </div>
+                <div class="text-content">
+                    <div class="title_">${galaxies[i].name}</div>
+                    <div class="para">${galaxies[i].description}</div>
+                    <a style="${i % 2 == 1 ? "float:left;text-align:left;padding-right:0; padding-left:10px;" : ""}" href="${galaxies[i].url}">More.</a>
+                </div>
+                
+            </div>`
+        }
+        document.querySelectorAll('a').forEach(a => {
+            if (a.href.includes('#')) {
+                a.href = location.href.includes("galaxies.html") ? location.href.split('galaxies.html').join("error.html") : location.href + "/error.html"
+            }
+        })
+
+    </script>
+    <script src="../js/menu.js"></script>
+</body>
+
+</html>

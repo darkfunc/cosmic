@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Journey Through the Universe and Beyond">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <title>COSMIC EXPLORER</title>
+</head>
+
+<body>
+    <nav>
+        <header>
+            <div class="logo"><a href="index.html">COSMIC<span>EXP</span>LORER</a></div>
+            
+       <!-- Desktop Links -->
+
+            <div class="links">
+                <a href="index.html" class="active">explore</a>
+                <a href="./pages/planets.html">planets</a>
+                <a href="./pages/galaxies.html">galaxies</a>
+                <a href="#">Join CE</a>
+            </div>
+            <div class="hamburger-menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                </svg>
+            </div>
+    </header>
+
+    <!-- Mobile Menu Links -->
+
+        <aside class="mobile_menu">
+            <div class="mb_links">
+                <a href="index.html" class="active">Explore</a>
+                <a href="./pages/planets.html">planets</a>
+                <a href="./pages/galaxies.html">galaxies</a>
+                <a href="#">Join CE</a>
+            </div>
+        </aside>
+    </nav>
+   <main>
+    <!-- Hero Section -->
+
+    <section>
+        <div class="text-content">
+            <div class="title">
+                <h2>COSMIC <span>EXPLORER</span></h2>
+            </div>
+            <div class="subtitle">Journey Through the Universe and Beyond.</div>
+            <button class="glow-effect" onclick="window.scrollBy(0, window.innerHeight)">Explore More.</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about">
+        <div class="title"><span>cosmic </span>explorer <span>?</span></div>
+        <p><span>Cosmic Explorer</span> is your ultimate celestial journey through the cosmos, encapsulating the marvels
+            of space and planets within a single digital platform. Embark on odyssey of astronomical discovery as you
+            navigate through captivating articles, stunning imagery, and immersive multimedia experiences. Deleve into
+            the mysteries of distant galaxies, traverse the landscapes of alien worlds, and unravel the secrets ofour
+            own solar system. Whether you're an amateur stargazer or a seasoned astronomer, Cosmic Explorer offers a
+            comprehensive exploration of the universe, igniting curiosity and wonder with each click. Join usas we
+            voyage through the cosmos, expanding horizons and inspiring the next generation of space explorers.</p>
+    </section>
+
+    <!-- Explore Section -->
+
+    <section class="explore">
+        <div class="title">Let's Explore</div>
+        <div>
+            <div><span>Planets</span>
+                <div id="planet_details" class="details">
+                </div>
+            </div>
+            <div class="galaxies">
+                <span>Galaxies</span>
+                <div class="details">
+                    <div class="detail glow-effect">
+                        <img src="./images/galaxies/milky-way.webp"></img>
+                        <div class="text">
+                            <span>The Milky Way</span>
+                            <p>Our home galaxy is called the Milky Way.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    <!-- Footer -->
+
+    <footer>
+        <div>
+            <div class="join">
+                <div>Sign up for our newsletter</div>
+            </div>
+            <div class="newsletter">
+                <form>
+                    <input type="text" placeholder="abc@anymail.com">
+                    <button>Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy;<span id="year"></span> All rights reserved by <a href="https://github.com/ufw0x">Sithika</a>.
+        </div>
+    </footer>
+    <script src="./js/index.js"></script>
+    <script src="./js/menu.js"></script>
+
+</body>
+
+</html>

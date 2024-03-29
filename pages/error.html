@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CE | 404 Not Found!</title>
+    <style>
+        .error {
+            display: flex;
+            flex-direction: column;
+            min-width: 300px;
+            width: auto;
+            height: 150px;
+            padding: 50px;
+            font-size: 50px;
+            font-family: var(--chakra);
+            justify-content: center;
+            align-items: center;
+            margin-top: 100px;
+            background: #000;
+            color: var(--skin-color-1);
+            font-weight: 600;
+        }
+
+        @media screen and (max-width:655px) {
+            .error {
+                font-size: 20px;
+                text-align: center;
+            }
+
+            body {
+                padding: 0 !important;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+    <nav>
+        <header>
+            <div class="logo"><a href="../index.html">COSMIC<span>EXP</span>LORER</a></div>
+
+            <!-- Desktop Links -->
+
+            <div class="links">
+                <a href="../index.html">explore</a>
+                <a href="./planets.html">planets</a>
+                <a href="./galaxies.html">galaxies</a>
+                <a href="#">Join CE</a>
+            </div>
+            <div class="hamburger-menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                </svg>
+            </div>
+        </header>
+
+        <!-- Mobile Menu Links -->
+
+        <aside class="mobile_menu">
+            <div class="mb_links">
+                <a href="../index.html">Explore</a>
+                <a href="./planets.html">planets</a>
+                <a href="./galaxies.html">galaxies</a>
+                <a href="#">Join CE</a>
+            </div>
+        </aside>
+    </nav>
+    <div class="error">4O4 N0T F0UND <a href="../index.html">Returning to universe<span id="dots">.</span></a></div>
+    <script>
+        for (let i = 0; i < 3; i++) {
+            if (i == 2) {
+                setTimeout(() => { location.href = location.href.split('pages/error.html').join('index.html'); }, 2000)
+            } else {
+                setTimeout(() => {
+                    document.getElementById("dots").innerText += "."
+                }, 3000 * i)
+            }
+        }
+    </script>
+    <script src="../js/menu.js"></script>
+</body>
+
+</html>

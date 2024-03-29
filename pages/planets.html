@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+    <style>
+        main {
+            width: 100%;
+            height: 100%;
+            min-height: 100vh;
+            background-color: #000000a2;
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero .title {
+            font-family: var(--chakra);
+            text-transform: uppercase;
+            font-weight: 700;
+            background-image: linear-gradient(to right, transparent, var(--skin-color-1));
+            backdrop-filter: blur(30px);
+            font-size: 60px;
+        }
+
+        .hero>p {
+            font-weight: 400;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .content {
+            /* background-color: rgba(240, 248, 255, 0.417); */
+            min-width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content>div {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid var(--skin-color-1);
+            margin: 10px 0;
+        }
+
+        .content .image-content img {
+            width: 300px;
+            height: 300px;
+            /* border-radius: 100%; */
+
+        }
+
+        .content .image-content {
+            background: #000;
+            min-height: 300px;
+        }
+
+        .content .text-content {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            min-height: 300px;
+            margin: 0;
+            background-color: #000000c5;
+        }
+
+        .content .text-content .title_ {
+            background-image: linear-gradient(to right, transparent, var(--skin-color-1));
+            backdrop-filter: blur(30px);
+            font-size: 30px;
+            font-family: var(--chakra);
+            text-transform: uppercase;
+            color: #fff;
+            padding-left: 20px;
+        }
+
+        .content .text-content .para {
+            padding: 20px;
+        }
+
+        .content .text-content a {
+            float: right;
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        footer {
+            height: 100px;
+            min-height: 0 !important;
+            background-color: #000000a2;
+        }
+
+
+        a:hover {
+            opacity: 0.5;
+        }
+
+        @media screen and (max-width:575px) {
+            .content div {
+                flex-direction: column !important;
+            }
+
+            .content .image-content img {
+                width: 350px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="../css/global.css">
+    <title>CE | PLANETS</title>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <header>
+                <div class="logo"><a href="../index.html">COSMIC<span>EXP</span>LORER</a></div>
+
+                <!-- Desktop Links -->
+
+                <div class="links">
+                    <a href="../index.html">explore</a>
+                    <a href="./planets.html" class="active">planets</a>
+                    <a href="./galaxies.html">galaxies</a>
+                    <a href="#">Join CE</a>
+                </div>
+                <div class="hamburger-menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
+                    </svg>
+                </div>
+            </header>
+
+            <!-- Mobile Menu Links -->
+
+            <aside class="mobile_menu">
+                <div class="mb_links">
+                    <a href="../index.html">Explore</a>
+                    <a href="./planets.html" class="active">planets</a>
+                    <a href="./galaxies.html">galaxies</a>
+                    <a href="#">Join CE</a>
+                </div>
+            </aside>
+        </nav>
+        <section class="hero">
+            <div class="title">THE PLANETS</div>
+            <p>Our solar system has eight planets, and five dwarf planets - all located in an outer spiral arm of the
+                Milky Way galaxy called the Orion Arm.</p>
+                <button onclick="window.scrollBy(0, window.innerHeight)" class="scroll" style="background-color: transparent; color: var(--skin-color-1); border: none;"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                    class="bi bi-arrow-down" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
+                </svg></button>
+        </section>
+        <section class="content">
+        </section>
+    </main>
+    <footer>
+        <div class="copyright">
+            &copy;<span id="year"></span> All rights reserved by <a href="https://github.com/ufw0x">Sithika</a>.
+        </div>
+    </footer>
+    <script>
+        const planets = [
+            {
+                name: "Mercury",
+                description: "Mercury is the smallest planet in our solar system and is closest to the Sun. It is named after the Roman messenger god due to its fast orbit around the Sun, completing a revolution in just 88 Earth days. Despite its proximity to the Sun, Mercury experiences extreme temperature variations, with scorching hot days and freezing cold nights.",
+                url: "https://solarsystem.nasa.gov/planets/mercury/overview/",
+                image_url: "mercury.webp"
+            },
+            {
+                name: "Venus",
+                description: "Venus is similar in size to Earth but has a thick toxic atmosphere that traps heat, making it the hottest planet in our solar system. It is often called Earth's 'sister planet' due to their similar size and composition. Venus is named after the Roman goddess of love and beauty, and its surface is covered in volcanic plains, mountains, and vast deserts.",
+                url: "https://solarsystem.nasa.gov/planets/venus/overview/",
+                image_url: "venus.webp"
+            },
+            {
+                name: "Earth",
+                description: "Earth is the third planet from the Sun and is the only known planet to support life. It has a diverse range of ecosystems, including oceans, forests, deserts, and polar regions, which sustain a rich variety of plant and animal life. Earth's atmosphere protects it from harmful radiation and regulates its temperature, making it an ideal habitat for living organisms.",
+                url: "https://solarsystem.nasa.gov/planets/earth/overview/",
+                image_url: "earth.gif"
+            },
+            {
+                name: "Mars",
+                description: "Mars is known as the 'Red Planet' due to its reddish appearance caused by iron oxide on its surface. It has polar ice caps, volcanoes, valleys, and deserts, making it a fascinating subject of study for scientists. Mars is the most similar planet to Earth in terms of geology and may have supported microbial life in the past.",
+                url: "https://solarsystem.nasa.gov/planets/mars/overview/",
+                image_url: "mars.webp"
+            },
+            {
+                name: "Jupiter",
+                description: "Jupiter is the largest planet in our solar system and is known for its massive size, colorful clouds, and numerous moons. It is a gas giant composed mostly of hydrogen and helium, with a small rocky core. Jupiter's Great Red Spot is a massive storm that has been raging for centuries, and its magnetic field is the strongest of any planet in the solar system.",
+                url: "https://solarsystem.nasa.gov/planets/jupiter/overview/",
+                image_url: "jupiter.webp"
+            },
+            {
+                name: "Saturn",
+                description: "Saturn is known for its beautiful rings made of ice and dust particles. It is the second-largest planet in our solar system and is predominantly composed of hydrogen and helium. Saturn has the most extensive ring system of any planet, consisting of thousands of individual rings. It also has a diverse collection of moons, with over 80 confirmed satellites.",
+                url: "https://solarsystem.nasa.gov/planets/saturn/overview/",
+                image_url: "saturn.gif"
+            },
+            {
+                name: "Uranus",
+                description: "Uranus is a gas giant with a unique feature - it rotates on its side. It has a pale blue-green color due to methane in its atmosphere, which gives it a distinctly different appearance from other gas giants. Uranus has a system of faint rings and a collection of moons, the largest of which are named after characters from the works of William Shakespeare and Alexander Pope.",
+                url: "https://solarsystem.nasa.gov/planets/uranus/overview/",
+                image_url: "uranus.webp"
+            },
+            {
+                name: "Neptune",
+                description: "Neptune is the farthest planet from the Sun and is a cold, windy place with a blue hue due to methane in its atmosphere. It is a gas giant similar in composition to Uranus, with hydrogen, helium, and methane making up most of its atmosphere. Neptune has a system of rings, although they are fainter than those of Saturn, and it has a collection of moons, the largest of which is Triton.",
+                url: "https://solarsystem.nasa.gov/planets/neptune/overview/",
+                image_url: "neptune.webp"
+            }
+        ];
+
+        console.log(planets);
+
+
+        for (let i = 0; i < planets.length; i++) {
+            document.querySelector('.content').innerHTML += `<div class="glow-effect" style="${i % 2 == 1 ? "flex-direction:row-reverse;" : ""}">
+                <div class="image-content">
+                    <img src="../images/planets/${planets[i].image_url}" alt="${planets[i].name}">
+                </div>
+                <div class="text-content">
+                    <div class="title_">${planets[i].name}</div>
+                    <div class="para">${planets[i].description}</div>
+                    <a style="${i % 2 == 1 ? "float:left;text-align:left;padding-right:0; padding-left:10px;" : ""}" href="${planets[i].url}">More.</a>
+                </div>
+                
+            </div>`
+        }
+        document.querySelectorAll('a').forEach(a => {
+            if (a.href.includes('#')) {
+                a.href = location.href.includes("planets.html") ? location.href.split('planets.html').join("error.html") : location.href + "/error.html"
+            }
+        })
+    </script>
+    <script src="../js/menu.js"></script>
+</body>
+
+</html>
